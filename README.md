@@ -1,0 +1,2 @@
+# Zomato-India-Restaurant-Data-Analysis-Project
+Analyzed Zomato India restaurant data using Microsoft Excel to identify insights on restaurant ratings, votes, cuisines, pricing, online ordering, table booking, &amp; delivery trends. Applied data cleaning, Excel formulas, Pivot Tables, &amp; data visualization to uncover patterns &amp; generate meaningful business insights for data-driven decision-making.
